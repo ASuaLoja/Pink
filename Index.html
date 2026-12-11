@@ -311,4 +311,1070 @@
 
                 <!-- Destaques Estatísticos -->
                 <div class="lg:col-span-6 grid sm:grid-cols-2 gap-5">
-                    <div class="p-7 rounded-3xl bg-pinkblush/70 border border-pinksoft hover:shadow-soft tra
+                    <div class="p-7 rounded-3xl bg-pinkblush/70 border border-pinksoft hover:shadow-soft transition-all">
+                        <div class="w-12 h-12 rounded-2xl bg-white text-pinkbrand flex items-center justify-center text-xl shadow-sm mb-4">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <p class="font-serif text-4xl font-bold text-charcoal">+18 Anos</p>
+                        <p class="text-sm font-semibold text-pinkbrand mt-1">De História em Braga</p>
+                        <p class="text-xs text-charcoal/70 mt-2">Dedicação contínua a vestir famílias e complementar estilos.</p>
+                    </div>
+
+                    <div class="p-7 rounded-3xl bg-champagnelight/60 border border-champagne/20 hover:shadow-soft transition-all">
+                        <div class="w-12 h-12 rounded-2xl bg-white text-champagne flex items-center justify-center text-xl shadow-sm mb-4">
+                            <i class="fa-solid fa-store"></i>
+                        </div>
+                        <p class="font-serif text-4xl font-bold text-charcoal">2 Lojas</p>
+                        <p class="text-sm font-semibold text-champagne mt-1">Tadim & Celeirós</p>
+                        <p class="text-xs text-charcoal/70 mt-2">Dois espaços físicos em Braga prontos para o receber.</p>
+                    </div>
+
+                    <div class="p-7 rounded-3xl bg-white border border-pinksoft shadow-card sm:col-span-2 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 rounded-2xl bg-pinkblush text-pinkbrand flex items-center justify-center text-2xl shrink-0">
+                                <i class="fa-solid fa-heart"></i>
+                            </div>
+                            <div>
+                                <div class="flex items-center gap-2">
+                                    <span class="font-serif text-2xl sm:text-3xl font-bold text-charcoal">100% Recomendada</span>
+                                </div>
+                                <p class="text-sm text-charcoal/75 mt-0.5">
+                                    <strong>5.0 ★</strong> no Google e <strong>100%</strong> no Facebook com <strong>+5 mil seguidores</strong>
+                                </p>
+                            </div>
+                        </div>
+                        <a href="#avaliacoes" class="text-xs font-bold uppercase tracking-wider text-pinkbrand hover:underline shrink-0">
+                            Ver críticas →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECÇÃO COLEÇÕES & MARCAS ==================== -->
+    <section id="colecoes" class="py-20 bg-pinkblush/50 border-y border-pinksoft">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-pinkbrand">Coleções & Universo Pink</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-charcoal mt-2 mb-4">O Que Encontra na Pink</h2>
+                <p class="text-charcoal/75 text-sm sm:text-base">
+                    Explore as nossas categorias principais. Como recebemos novidades semanalmente, pode consultar preços e tamanhos disponíveis diretamente connosco.
+                </p>
+            </div>
+
+            <!-- Filtros Interativos -->
+            <div class="flex items-center justify-start sm:justify-center gap-2.5 overflow-x-auto no-scrollbar pb-4 mb-8 reveal">
+                <button onclick="filterCategories('todos')" data-filter="todos" class="filter-btn active px-5 py-2.5 rounded-full text-sm font-semibold bg-pinkbrand text-white shadow-sm whitespace-nowrap transition-all">
+                    Todas as Coleções
+                </button>
+                <button onclick="filterCategories('acessorios')" data-filter="acessorios" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-charcoal/80 hover:bg-pinksoft whitespace-nowrap transition-all border border-pinksoft">
+                    Acessórios & Malas
+                </button>
+                <button onclick="filterCategories('cerimonia')" data-filter="cerimonia" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-charcoal/80 hover:bg-pinksoft whitespace-nowrap transition-all border border-pinksoft">
+                    Cerimónia & Festa
+                </button>
+                <button onclick="filterCategories('infantil')" data-filter="infantil" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-charcoal/80 hover:bg-pinksoft whitespace-nowrap transition-all border border-pinksoft">
+                    Infantil & Juvenil
+                </button>
+                <button onclick="filterCategories('praia')" data-filter="praia" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-charcoal/80 hover:bg-pinksoft whitespace-nowrap transition-all border border-pinksoft">
+                    Praia & Fitnesswear
+                </button>
+            </div>
+
+            <!-- Grid de Categorias -->
+            <div id="categories-grid" class="grid md:grid-cols-2 gap-6 lg:gap-8 reveal">
+                
+                <!-- Card 1: Acessórios de Moda, Bijuteria & Malas -->
+                <div data-category="acessorios" class="category-card bg-white rounded-3xl p-7 sm:p-8 shadow-card border border-pinksoft hover:border-pinkbrand/30 transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-14 h-14 rounded-2xl bg-pinkblush text-pinkbrand flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-bag-shopping"></i>
+                            </div>
+                            <span class="text-xs font-semibold px-3 py-1 rounded-full bg-champagnelight text-champagne">Tadim & Celeirós</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-charcoal mb-3">Acessórios de Moda, Bijuteria & Malas</h3>
+                        <p class="text-charcoal/75 text-sm leading-relaxed mb-5">
+                            O coração da Pink. Carteiras, malas de senhora para o dia a dia ou festa, colares, brincos, pulseiras e acessórios de cabelo que elevam qualquer conjunto com elegância e brilho.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs bg-gray-100 text-charcoal/80 px-3 py-1 rounded-lg">Malas & Carteiras</span>
+                            <span class="text-xs bg-gray-100 text-charcoal/80 px-3 py-1 rounded-lg">Bijuteria Fina</span>
+                            <span class="text-xs bg-gray-100 text-charcoal/80 px-3 py-1 rounded-lg">Acessórios de Cabelo</span>
+                        </div>
+                    </div>
+                    <button onclick="openInquiryModal('Acessórios de Moda, Bijuteria & Malas')" class="w-full py-3 rounded-2xl bg-pinkblush hover:bg-pinkbrand text-pinkbrand hover:text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2">
+                        <span>Pedir sugestões desta coleção</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Card 2: Cerimónia & Festa -->
+                <div data-category="cerimonia" class="category-card bg-white rounded-3xl p-7 sm:p-8 shadow-card border border-pinksoft hover:border-pinkbrand/30 transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-14 h-14 rounded-2xl bg-champagnelight text-champagne flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            </div>
+                            <span class="text-xs font-semibold px-3 py-1 rounded-full bg-pinkblush text-pinkbrand">Ocasiões Especiais</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-charcoal mb-3">Cerimónia & Festa</h3>
+                        <p class="text-charcoal/75 text-sm leading-relaxed mb-5">
+                            Casamentos, batizados, comunhões ou eventos festivos. Dispomos de vestidos, conjuntos elegantes e todos os complementos (clutches, brincos e toucados) para brilhar em cada celebração.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs bg-gray-100 text-charcoal/80 px-3 py-1 rounded-lg">Vestidos de Festa</span>
+                            <span class="text-xs bg-gray-100 text-charcoal/80 px-3 py-1 rounded-lg">Conjuntos Elegantes</span>
+                            <span class="text-xs bg-gray-100 text-charcoal/80 px-3 py-1 rounded-lg">Clutches & Complementos</span>
+                        </div>
+                    </div>
+                    <button onclick="openInquiryModal('Cerimónia & Festa')" class="w-full py-3 rounded-2xl bg-pinkblush hover:bg-pinkbrand text-pinkbrand hover:text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2">
+                        <span>Consultar looks de cerimónia</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Card 3: Moda Infantil & Juvenil -->
+                <div data-category="infantil" class="category-card bg-white rounded-3xl p-7 sm:p-8 shadow-card border border-pinksoft hover:border-pinkbrand/30 transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-14 h-14 rounded-2xl bg-pinkblush text-pinkbrand flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-child-reaching"></i>
+                            </div>
+                            <span class="text-xs font-semibold px-3 py-1 rounded-full bg-champagnelight text-champagne">Loja Tadim</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-charcoal mb-3">Moda Infantil & Juvenil</h3>
+                        <p class="text-charcoal/75 text-sm leading-relaxed mb-5">
+                            Roupa selecionada com carinho para bebé, criança e jovem. Conforto, qualidade e design encantador tanto para o dia a dia escolar como para momentos de cerimónia infantil.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs bg-gray-100 text-charcoal/80 px-3 py-1 rounded-lg">Bebé & Criança</span>
+                            <span class="text-xs bg-gray-100 text-charcoal/80 px-3 py-1 rounded-lg">Moda Juvenil</span>
+                            <span class="text-xs bg-gray-100 text-charcoal/80 px-3 py-1 rounded-lg">Cerimónia Infantil</span>
+                        </div>
+                    </div>
+                    <button onclick="openInquiryModal('Moda Infantil & Juvenil')" class="w-full py-3 rounded-2xl bg-pinkblush hover:bg-pinkbrand text-pinkbrand hover:text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2">
+                        <span>Perguntar tamanhos disponíveis</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Card 4: Moda Praia & Fitnesswear -->
+                <div data-category="praia" class="category-card bg-white rounded-3xl p-7 sm:p-8 shadow-card border border-pinksoft hover:border-pinkbrand/30 transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-14 h-14 rounded-2xl bg-champagnelight text-champagne flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-sun"></i>
+                            </div>
+                            <span class="text-xs font-semibold px-3 py-1 rounded-full bg-pinkblush text-pinkbrand">Conforto & Estilo</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-charcoal mb-3">Moda Praia & Fitnesswear</h3>
+                        <p class="text-charcoal/75 text-sm leading-relaxed mb-5">
+                            Para os dias de sol ou para os treinos cheios de energia. Biquínis, fatos de banho, saídas de praia leves e conjuntos desportivos que aliam conforto, corte moderno e estilo.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs bg-gray-100 text-charcoal/80 px-3 py-1 rounded-lg">Biquínis & Fatos de Banho</span>
+                            <span class="text-xs bg-gray-100 text-charcoal/80 px-3 py-1 rounded-lg">Saídas de Praia</span>
+                            <span class="text-xs bg-gray-100 text-charcoal/80 px-3 py-1 rounded-lg">Conjuntos Fitness</span>
+                        </div>
+                    </div>
+                    <button onclick="openInquiryModal('Moda Praia & Fitnesswear')" class="w-full py-3 rounded-2xl bg-pinkblush hover:bg-pinkbrand text-pinkbrand hover:text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2">
+                        <span>Ver novidades Praia & Fitness</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Showcase de Marcas Parceiras -->
+            <div class="mt-16 pt-12 border-t border-pinkbrand/15 reveal">
+                <div class="text-center mb-8">
+                    <p class="text-xs font-bold uppercase tracking-[0.2em] text-champagne">Marcas Selecionadas</p>
+                    <h3 class="text-2xl font-bold text-charcoal mt-1">Marcas Parceiras na Pink</h3>
+                </div>
+                
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+                    <div class="bg-white rounded-2xl p-5 border border-pinksoft shadow-sm flex flex-col items-center justify-center text-center hover:border-champagne transition-colors">
+                        <span class="font-serif font-bold text-lg text-charcoal tracking-wide">Mayoral</span>
+                        <span class="text-[11px] text-charcoal/50 mt-1">Moda Infantil</span>
+                    </div>
+                    <div class="bg-white rounded-2xl p-5 border border-pinksoft shadow-sm flex flex-col items-center justify-center text-center hover:border-champagne transition-colors">
+                        <span class="font-serif font-bold text-base text-charcoal tracking-wide">Juliana</span>
+                        <span class="text-[11px] text-charcoal/50 mt-1">Baby Clothes</span>
+                    </div>
+                    <div class="bg-white rounded-2xl p-5 border border-pinksoft shadow-sm flex flex-col items-center justify-center text-center hover:border-champagne transition-colors">
+                        <span class="font-serif font-bold text-lg text-charcoal tracking-wide">Ativo Kids</span>
+                        <span class="text-[11px] text-charcoal/50 mt-1">Infantil & Juvenil</span>
+                    </div>
+                    <div class="bg-white rounded-2xl p-5 border border-pinksoft shadow-sm flex flex-col items-center justify-center text-center hover:border-champagne transition-colors">
+                        <span class="font-serif font-bold text-lg text-charcoal tracking-wide">Abel & Lula</span>
+                        <span class="text-[11px] text-charcoal/50 mt-1">Cerimónia Infantil</span>
+                    </div>
+                    <div class="bg-white rounded-2xl p-5 border border-pinksoft shadow-sm flex flex-col items-center justify-center text-center hover:border-champagne transition-colors">
+                        <span class="font-serif font-bold text-lg text-charcoal tracking-wide">Bevip</span>
+                        <span class="text-[11px] text-charcoal/50 mt-1">Moda & Estilo</span>
+                    </div>
+                    <div class="bg-white rounded-2xl p-5 border border-pinksoft shadow-sm flex flex-col items-center justify-center text-center hover:border-champagne transition-colors">
+                        <span class="font-serif font-bold text-lg text-charcoal tracking-wide">Losan</span>
+                        <span class="text-[11px] text-charcoal/50 mt-1">Casual & Kids</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECÇÃO SERVIÇOS EXCLUSIVOS ==================== -->
+    <section id="servicos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-champagne">Comodidade & Carinho</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-charcoal mt-2 mb-4">Serviços Exclusivos Pink</h2>
+                <p class="text-charcoal/75 text-sm sm:text-base">
+                    Quer nos visite em Braga ou compre a partir de casa, garantimos uma experiência simples, rápida e totalmente personalizada.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 reveal">
+                <!-- Serviço 1: Envios CTT -->
+                <div class="rounded-3xl p-8 bg-gradient-to-b from-pinkblush/80 to-white border border-pinksoft shadow-card relative overflow-hidden">
+                    <div class="w-14 h-14 rounded-2xl bg-pinkbrand text-white flex items-center justify-center text-2xl shadow-md mb-6">
+                        <i class="fa-solid fa-box-open"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-charcoal mb-3">Envios por CTT para todo o País</h3>
+                    <p class="text-sm text-charcoal/75 leading-relaxed mb-6">
+                        Viu uma peça no nosso Instagram ou Facebook? Encomende facilmente através de mensagem privada no Instagram, Facebook ou WhatsApp e receba comodamente em sua casa via CTT.
+                    </p>
+                    <button onclick="openInquiryModal('Encomenda com envio por CTT')" class="text-sm font-bold text-pinkbrand hover:text-pinkvibrant inline-flex items-center gap-1.5">
+                        <span>Encomendar agora</span>
+                        <i class="fa-solid fa-chevron-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Serviço 2: Gift Vouchers -->
+                <div class="rounded-3xl p-8 bg-gradient-to-b from-champagnelight/70 to-white border border-champagne/25 shadow-card relative overflow-hidden">
+                    <div class="w-14 h-14 rounded-2xl bg-champagne text-white flex items-center justify-center text-2xl shadow-md mb-6">
+                        <i class="fa-solid fa-gift"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-charcoal mb-3">Gift Vouchers (Vales Oferta)</h3>
+                    <p class="text-sm text-charcoal/75 leading-relaxed mb-6">
+                        O presente perfeito para aniversários, Natal, Dia da Mãe ou qualquer ocasião especial. Disponíveis com apresentação cuidada nas nossas lojas ou por mensagem privada.
+                    </p>
+                    <button onclick="openInquiryModal('Informações sobre Gift Voucher (Vale Oferta)')" class="text-sm font-bold text-champagne hover:opacity-80 inline-flex items-center gap-1.5">
+                        <span>Pedir Vale Oferta</span>
+                        <i class="fa-solid fa-chevron-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Serviço 3: Atendimento Personalizado -->
+                <div class="rounded-3xl p-8 bg-gradient-to-b from-pinkblush/80 to-white border border-pinksoft shadow-card relative overflow-hidden">
+                    <div class="w-14 h-14 rounded-2xl bg-charcoal text-white flex items-center justify-center text-2xl shadow-md mb-6">
+                        <i class="fa-regular fa-comments"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-charcoal mb-3">Atendimento Personalizado via DM</h3>
+                    <p class="text-sm text-charcoal/75 leading-relaxed mb-6">
+                        Tem dúvidas sobre tamanhos, preços ou disponibilidade de um artigo em loja? Envie-nos mensagem e enviamos fotografias, medidas e sugestões de looks completos à sua medida.
+                    </p>
+                    <button onclick="openInquiryModal('Consulta de preço / disponibilidade em loja')" class="text-sm font-bold text-pinkbrand hover:text-pinkvibrant inline-flex items-center gap-1.5">
+                        <span>Falar com a equipa</span>
+                        <i class="fa-solid fa-chevron-right text-xs"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECÇÃO AVALIAÇÕES DE CLIENTES ==================== -->
+    <section id="avaliacoes" class="py-20 bg-pinkblush/60 border-y border-pinksoft">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-pinkbrand">O Que Dizem Quem Nos Visita</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-charcoal mt-2">Avaliações de Clientes</h2>
+                </div>
+
+                <!-- Badges Google & Facebook -->
+                <div class="flex flex-wrap items-center gap-4">
+                    <div class="bg-white px-5 py-3 rounded-2xl border border-pinksoft shadow-sm flex items-center gap-3">
+                        <i class="fa-brands fa-google text-xl text-pinkbrand"></i>
+                        <div>
+                            <div class="flex items-center gap-1 text-amber-400 text-xs">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span class="text-charcoal font-bold ml-1 text-sm">5,0</span>
+                            </div>
+                            <p class="text-[11px] text-charcoal/65">Classificação no Google</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white px-5 py-3 rounded-2xl border border-pinksoft shadow-sm flex items-center gap-3">
+                        <i class="fa-brands fa-facebook text-xl text-blue-600"></i>
+                        <div>
+                            <p class="text-sm font-bold text-charcoal">100% Recomendam</p>
+                            <p class="text-[11px] text-charcoal/65">Baseado em 34 críticas</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grid de Depoimentos -->
+            <div class="grid md:grid-cols-3 gap-6 reveal">
+                
+                <!-- Depoimento Real em Destaque -->
+                <div class="bg-white rounded-3xl p-7 shadow-soft border-2 border-pinkbrand/25 relative flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex text-amber-400 text-sm gap-0.5">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-pinkblush text-pinkbrand">Google Review</span>
+                        </div>
+                        <p class="font-serif italic text-xl text-charcoal leading-relaxed mb-6">
+                            "As meninas são super simpáticas e atenciosas 😍"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gray-100">
+                        <div class="w-10 h-10 rounded-full bg-pinkbrand text-white font-bold flex items-center justify-center text-sm">
+                            AV
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-charcoal">Alexandra Vieira</p>
+                            <p class="text-xs text-charcoal/60">Guia Local • 5 estrelas</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destaque 2 -->
+                <div class="bg-white rounded-3xl p-7 shadow-card border border-pinksoft flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex text-amber-400 text-sm gap-0.5">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-[11px] font-semibold text-charcoal/50">Comunidade Facebook</span>
+                        </div>
+                        <p class="text-charcoal/85 text-sm leading-relaxed mb-6">
+                            "Atendimento 5 estrelas tanto na loja como nas mensagens do Instagram! Ajudaram-me a conjugar a mala e os brincos perfeitos para um casamento e chegou tudo impecável."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gray-100">
+                        <div class="w-10 h-10 rounded-full bg-champagnelight text-champagne font-bold flex items-center justify-center text-sm">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-charcoal">Cliente Verificada</p>
+                            <p class="text-xs text-charcoal/60">Recomendação Facebook</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destaque 3 -->
+                <div class="bg-white rounded-3xl p-7 shadow-card border border-pinksoft flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex text-amber-400 text-sm gap-0.5">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-[11px] font-semibold text-charcoal/50">Clientes em Braga</span>
+                        </div>
+                        <p class="text-charcoal/85 text-sm leading-relaxed mb-6">
+                            "Adoro a variedade de marcas infantis como Mayoral e Abel & Lula, além das novidades semanais em bijuteria e roupa. Uma referência em Braga há muitos anos!"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gray-100">
+                        <div class="w-10 h-10 rounded-full bg-pinkblush text-pinkbrand font-bold flex items-center justify-center text-sm">
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-charcoal">Cliente Habitual</p>
+                            <p class="text-xs text-charcoal/60">Braga, Portugal</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECÇÃO AS NOSSAS LOJAS EM BRAGA ==================== -->
+    <section id="lojas" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-champagne">Visite-nos em Braga</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-charcoal mt-2 mb-4">As Nossas Lojas em Braga</h2>
+                <p class="text-charcoal/75 text-sm sm:text-base">
+                    Contamos com dois espaços físicos em Braga para melhor o servir. Esperamos pela sua visita!
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8 reveal">
+                
+                <!-- LOJA 1: TADIM -->
+                <div class="rounded-[2rem] bg-white border border-pinksoft shadow-soft overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <!-- Cabeçalho visual da loja -->
+                        <div class="bg-gradient-to-r from-pinkbrand to-pinkvibrant p-7 text-white relative">
+                            <div class="flex items-center justify-between">
+                                <span class="px-3 py-1 rounded-full bg-white/20 text-xs font-bold uppercase tracking-wider">Loja 1 • Principal</span>
+                                <span id="store-status-badge" class="px-3 py-1 rounded-full bg-white text-charcoal text-xs font-bold flex items-center gap-1.5">
+                                    <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                                    <span id="store-status-text">A verificar horário...</span>
+                                </span>
+                            </div>
+                            <h3 class="text-2xl sm:text-3xl font-bold mt-4">Pink Tadim</h3>
+                            <p class="text-white/90 text-sm mt-1">Roupa, Cerimónia, Infantil & Acessórios de Moda</p>
+                        </div>
+
+                        <div class="p-7 sm:p-8 space-y-5">
+                            <!-- Morada -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-pinkblush text-pinkbrand flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold uppercase tracking-wider text-charcoal/50">Morada</p>
+                                    <p class="text-sm sm:text-base font-medium text-charcoal mt-0.5">
+                                        Rua General Humberto Delgado, nº 32 / 36<br>
+                                        4705-671 Tadim (Boca), Braga
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Horário -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-champagnelight text-champagne flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-regular fa-clock"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold uppercase tracking-wider text-charcoal/50">Horário de Funcionamento</p>
+                                    <p class="text-sm font-medium text-charcoal mt-0.5">
+                                        <strong>Segunda a Sábado:</strong> 10:00 – 19:00
+                                    </p>
+                                    <p class="text-sm text-pinkbrand font-medium">
+                                        <strong>Domingo:</strong> Encerrado
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Telefone / WhatsApp -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-pinkblush text-pinkbrand flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold uppercase tracking-wider text-charcoal/50">Telefone & WhatsApp</p>
+                                    <div class="flex flex-wrap items-center gap-3 mt-1">
+                                        <a href="tel:+351919108996" class="text-base font-bold text-charcoal hover:text-pinkbrand transition-colors">
+                                            919 108 996
+                                        </a>
+                                        <a href="https://wa.me/351919108996?text=Ol%C3%A1%20Pink!%20Gostaria%20de%20obter%20uma%20informa%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 transition-colors">
+                                            <i class="fa-brands fa-whatsapp"></i> Enviar WhatsApp
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Botões Ação Tadim -->
+                    <div class="px-7 pb-7 sm:px-8 sm:pb-8 pt-2 flex flex-col sm:flex-row gap-3">
+                        <a href="https://maps.app.goo.gl/Hyq2xLKR9duPXSHb6" target="_blank" rel="noopener noreferrer" class="btn-pink flex-1 text-white font-semibold py-3.5 px-5 rounded-2xl flex items-center justify-center gap-2 text-sm shadow-sm">
+                            <i class="fa-solid fa-diamond-turn-right"></i>
+                            <span>Abrir no Google Maps</span>
+                        </a>
+                        <a href="tel:+351919108996" class="py-3.5 px-5 rounded-2xl border border-pinksoft hover:bg-pinkblush text-charcoal font-semibold text-sm flex items-center justify-center gap-2 transition-colors">
+                            <i class="fa-solid fa-phone-volume text-pinkbrand"></i>
+                            <span>Ligar</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- LOJA 2: CELEIRÓS -->
+                <div class="rounded-[2rem] bg-white border border-pinksoft shadow-soft overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <!-- Cabeçalho visual da loja -->
+                        <div class="bg-gradient-to-r from-charcoal to-slate-800 p-7 text-white relative">
+                            <div class="flex items-center justify-between">
+                                <span class="px-3 py-1 rounded-full bg-white/15 text-xs font-bold uppercase tracking-wider">Loja 2 • Acessórios</span>
+                                <span class="px-3 py-1 rounded-full bg-champagne/30 text-champagnelight text-xs font-semibold">
+                                    Braga
+                                </span>
+                            </div>
+                            <h3 class="text-2xl sm:text-3xl font-bold mt-4">Pink Celeirós</h3>
+                            <p class="text-white/85 text-sm mt-1">Espaço dedicado a Acessórios de Moda</p>
+                        </div>
+
+                        <div class="p-7 sm:p-8 space-y-5">
+                            <!-- Localização -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-champagnelight text-champagne flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold uppercase tracking-wider text-charcoal/50">Localização</p>
+                                    <p class="text-sm sm:text-base font-medium text-charcoal mt-0.5">
+                                        Celeirós, Braga
+                                    </p>
+                                    <p class="text-xs text-charcoal/60 mt-1">Acesso rápido e localização central em Celeirós.</p>
+                                </div>
+                            </div>
+
+                            <!-- Especialidade -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-pinkblush text-pinkbrand flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-gem"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold uppercase tracking-wider text-charcoal/50">Especialidade da Loja</p>
+                                    <p class="text-sm font-medium text-charcoal mt-0.5">
+                                        Bijuteria, malas, carteiras e acessórios de moda para todas as ocasiões.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Contacto Geral -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-champagnelight text-champagne flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-regular fa-comment-dots"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold uppercase tracking-wider text-charcoal/50">Informação & Disponibilidade</p>
+                                    <p class="text-sm text-charcoal/75 mt-0.5">
+                                        Para confirmar horários ou disponibilidade de um acessório específico em Celeirós, contacte-nos pelo <strong>919 108 996</strong> ou via Instagram.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Botões Ação Celeirós -->
+                    <div class="px-7 pb-7 sm:px-8 sm:pb-8 pt-2 flex flex-col sm:flex-row gap-3">
+                        <a href="https://maps.app.goo.gl/RHP99VAUYjqFS27v9" target="_blank" rel="noopener noreferrer" class="flex-1 bg-charcoal hover:bg-slate-800 text-white font-semibold py-3.5 px-5 rounded-2xl flex items-center justify-center gap-2 text-sm shadow-sm transition-colors">
+                            <i class="fa-solid fa-diamond-turn-right"></i>
+                            <span>Abrir no Google Maps</span>
+                        </a>
+                        <button onclick="openInquiryModal('Informação sobre a loja de Celeirós')" class="py-3.5 px-5 rounded-2xl border border-pinksoft hover:bg-pinkblush text-pinkbrand font-semibold text-sm flex items-center justify-center gap-2 transition-colors">
+                            <i class="fa-regular fa-paper-plane"></i>
+                            <span>Enviar Mensagem</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECÇÃO CONTACTO & GERADOR DE MENSAGEM RÁPIDA ==================== -->
+    <section id="contacto" class="py-20 bg-gradient-to-b from-pinkblush/70 to-pinksoft/50 border-t border-pinksoft">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-start reveal">
+                
+                <!-- Coluna Esquerda: Redes Sociais & Contactos Diretos -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-pinkbrand">Fale Connosco</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-charcoal leading-tight">
+                        Estamos sempre à distância de uma mensagem.
+                    </h2>
+                    <p class="text-charcoal/75 text-sm sm:text-base leading-relaxed">
+                        Acompanhe as nossas publicações diárias no Instagram e no Facebook para descobrir as últimas novidades, preços e sugestões de looks.
+                    </p>
+
+                    <!-- Cartões de Contacto Direto -->
+                    <div class="space-y-3.5 pt-2">
+                        <a href="https://www.instagram.com/pink_acessoriosdemoda?cnvx=NWdwbXZucDVzZGY3" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-white border border-pinksoft hover:border-pinkbrand shadow-sm transition-all group">
+                            <div class="flex items-center gap-3.5">
+                                <div class="w-11 h-11 rounded-xl bg-gradient-to-tr from-amber-500 via-pink-600 to-purple-600 text-white flex items-center justify-center text-xl">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold text-charcoal group-hover:text-pinkbrand transition-colors">Instagram Oficial</p>
+                                    <p class="text-xs text-charcoal/60">@pink_acessoriosdemoda</p>
+                                </div>
+                            </div>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-charcoal/40 group-hover:text-pinkbrand"></i>
+                        </a>
+
+                        <a href="https://www.facebook.com/share/1Kwdnopu93/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-white border border-pinksoft hover:border-blue-500 shadow-sm transition-all group">
+                            <div class="flex items-center gap-3.5">
+                                <div class="w-11 h-11 rounded-xl bg-blue-600 text-white flex items-center justify-center text-xl">
+                                    <i class="fa-brands fa-facebook-f"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold text-charcoal group-hover:text-blue-600 transition-colors">Facebook Oficial</p>
+                                    <p class="text-xs text-charcoal/60">Pink-Acessórios de Moda (+5 mil seguidores)</p>
+                                </div>
+                            </div>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-charcoal/40 group-hover:text-blue-600"></i>
+                        </a>
+
+                        <a href="tel:+351919108996" class="flex items-center justify-between p-4 rounded-2xl bg-white border border-pinksoft hover:border-pinkbrand shadow-sm transition-all group">
+                            <div class="flex items-center gap-3.5">
+                                <div class="w-11 h-11 rounded-xl bg-pinkblush text-pinkbrand flex items-center justify-center text-lg">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold text-charcoal">Telefone / WhatsApp</p>
+                                    <p class="text-xs text-charcoal/60">919 108 996</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-semibold text-pinkbrand">Ligar</span>
+                        </a>
+
+                        <a href="mailto:pinkacessoriosmoda@gmail.com" class="flex items-center justify-between p-4 rounded-2xl bg-white border border-pinksoft hover:border-champagne shadow-sm transition-all group">
+                            <div class="flex items-center gap-3.5">
+                                <div class="w-11 h-11 rounded-xl bg-champagnelight text-champagne flex items-center justify-center text-lg">
+                                    <i class="fa-regular fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold text-charcoal">E-mail</p>
+                                    <p class="text-xs text-charcoal/60">pinkacessoriosmoda@gmail.com</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-semibold text-champagne">Escrever</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Coluna Direita: Assistente de Pedido / Consulta Rápida -->
+                <div class="lg:col-span-7 bg-white rounded-[2rem] p-7 sm:p-10 shadow-soft border border-pinksoft">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="w-9 h-9 rounded-xl bg-pinkblush text-pinkbrand flex items-center justify-center">
+                            <i class="fa-solid fa-wand-sparkles"></i>
+                        </span>
+                        <h3 class="text-2xl font-bold text-charcoal">Consulta Rápida de Preço ou Disponibilidade</h3>
+                    </div>
+                    <p class="text-sm text-charcoal/70 mb-6">
+                        Preencha os dados abaixo para gerar automaticamente a sua mensagem e enviar diretamente pelo <strong>WhatsApp</strong>, <strong>E-mail</strong> ou copiar para colar no <strong>Instagram / Facebook</strong>.
+                    </p>
+
+                    <form id="quick-inquiry-form" onsubmit="event.preventDefault();" class="space-y-4">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="client-name" class="block text-xs font-bold uppercase tracking-wider text-charcoal/70 mb-1.5">O Seu Nome</label>
+                                <input type="text" id="client-name" placeholder="Ex: Maria Silva" class="w-full px-4 py-3 rounded-xl bg-pinkblush/40 border border-pinksoft focus:border-pinkbrand focus:bg-white focus:outline-none text-sm transition-colors">
+                            </div>
+                            <div>
+                                <label for="inquiry-topic" class="block text-xs font-bold uppercase tracking-wider text-charcoal/70 mb-1.5">Assunto / Categoria</label>
+                                <select id="inquiry-topic" class="w-full px-4 py-3 rounded-xl bg-pinkblush/40 border border-pinksoft focus:border-pinkbrand focus:bg-white focus:outline-none text-sm transition-colors">
+                                    <option value="Consultar preço / disponibilidade">Consultar preço / disponibilidade</option>
+                                    <option value="Encomenda com envio por CTT">Encomenda com envio por CTT</option>
+                                    <option value="Acessórios de Moda, Bijuteria & Malas">Acessórios, Bijuteria & Malas</option>
+                                    <option value="Cerimónia & Festa">Cerimónia & Festa</option>
+                                    <option value="Moda Infantil & Juvenil">Moda Infantil & Juvenil</option>
+                                    <option value="Moda Praia & Fitnesswear">Moda Praia & Fitnesswear</option>
+                                    <option value="Gift Voucher (Vale Oferta)">Gift Voucher (Vale Oferta)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="inquiry-store" class="block text-xs font-bold uppercase tracking-wider text-charcoal/70 mb-1.5">Preferência de Loja ou Envio</label>
+                            <select id="inquiry-store" class="w-full px-4 py-3 rounded-xl bg-pinkblush/40 border border-pinksoft focus:border-pinkbrand focus:bg-white focus:outline-none text-sm transition-colors">
+                                <option value="Envio por CTT (Todo o país)">Envio por CTT (Todo o país)</option>
+                                <option value="Loja 1 – Tadim (Roupa e Acessórios)">Loja 1 – Tadim (Roupa e Acessórios)</option>
+                                <option value="Loja 2 – Celeirós (Acessórios)">Loja 2 – Celeirós (Acessórios)</option>
+                                <option value="Indiferente / Apenas informação">Indiferente / Apenas informação</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="inquiry-message" class="block text-xs font-bold uppercase tracking-wider text-charcoal/70 mb-1.5">O que procura? (Artigo, tamanho, cor ou marca)</label>
+                            <textarea id="inquiry-message" rows="3" placeholder="Ex: Olá! Vi um vestido da Abel & Lula no Instagram e gostaria de saber se têm disponível no tamanho 6 anos..." class="w-full px-4 py-3 rounded-xl bg-pinkblush/40 border border-pinksoft focus:border-pinkbrand focus:bg-white focus:outline-none text-sm transition-colors"></textarea>
+                        </div>
+
+                        <!-- Botões de Envio Multi-canal -->
+                        <div class="pt-2 grid sm:grid-cols-3 gap-3">
+                            <button type="button" onclick="sendViaWhatsApp()" class="py-3.5 px-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm flex items-center justify-center gap-2 shadow-sm transition-colors">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>WhatsApp</span>
+                            </button>
+
+                            <button type="button" onclick="copyAndOpenInstagram()" class="btn-pink py-3.5 px-4 rounded-2xl text-white font-semibold text-sm flex items-center justify-center gap-2 shadow-sm">
+                                <i class="fa-brands fa-instagram text-lg"></i>
+                                <span>Copiar p/ Instagram</span>
+                            </button>
+
+                            <button type="button" onclick="sendViaEmail()" class="py-3.5 px-4 rounded-2xl bg-charcoal hover:bg-slate-800 text-white font-semibold text-sm flex items-center justify-center gap-2 shadow-sm transition-colors">
+                                <i class="fa-regular fa-envelope text-base"></i>
+                                <span>Enviar E-mail</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-charcoal text-white pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+                
+                <!-- Marca -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-pinkbrand/20 border border-pinkbrand/40 flex items-center justify-center">
+                            <svg class="w-6 h-6 text-pinkvibrant" viewBox="0 0 64 64" fill="none">
+                                <path d="M32 6L38.8 23.2L57.4 24.4L43.1 36.3L47.7 54.4L32 44.5L16.3 54.4L20.9 36.3L6.6 24.4L25.2 23.2L32 6Z" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="font-serif text-xl font-bold text-white block leading-none">Pink</span>
+                            <span class="text-[10px] uppercase tracking-[0.2em] text-champagne font-semibold">Acessórios de Moda</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-white/70 leading-relaxed">
+                        Há cerca de 18 anos em Braga a vestir e a complementar momentos especiais com atendimento próximo e envios CTT para todo o país.
+                    </p>
+                    <div class="flex items-center gap-3 pt-1">
+                        <a href="https://www.instagram.com/pink_acessoriosdemoda?cnvx=NWdwbXZucDVzZGY3" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-full bg-white/10 hover:bg-pinkbrand flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/1Kwdnopu93/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-10 h-10 rounded-full bg-white/10 hover:bg-blue-600 flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://wa.me/351919108996" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-10 h-10 rounded-full bg-white/10 hover:bg-emerald-600 flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Links Rápidos -->
+                <div>
+                    <h4 class="font-serif text-lg font-semibold text-white mb-4">Navegação</h4>
+                    <ul class="space-y-2.5 text-sm text-white/70">
+                        <li><a href="#inicio" class="hover:text-pinkvibrant transition-colors">Início</a></li>
+                        <li><a href="#sobre" class="hover:text-pinkvibrant transition-colors">Sobre a Pink</a></li>
+                        <li><a href="#colecoes" class="hover:text-pinkvibrant transition-colors">Coleções & Marcas</a></li>
+                        <li><a href="#servicos" class="hover:text-pinkvibrant transition-colors">Envios CTT & Gift Vouchers</a></li>
+                        <li><a href="#avaliacoes" class="hover:text-pinkvibrant transition-colors">Avaliações de Clientes</a></li>
+                    </ul>
+                </div>
+
+                <!-- Lojas -->
+                <div>
+                    <h4 class="font-serif text-lg font-semibold text-white mb-4">As Nossas Lojas</h4>
+                    <ul class="space-y-3 text-sm text-white/70">
+                        <li>
+                            <strong class="text-white block">Loja 1 – Tadim (Roupa e Acessórios)</strong>
+                            <span>R. Gen. Humberto Delgado 32/36, 4705-671 Tadim, Braga</span>
+                        </li>
+                        <li>
+                            <strong class="text-white block">Loja 2 – Celeirós (Acessórios)</strong>
+                            <span>Celeirós, Braga</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Horário & Contacto -->
+                <div>
+                    <h4 class="font-serif text-lg font-semibold text-white mb-4">Horário & Contacto</h4>
+                    <ul class="space-y-2.5 text-sm text-white/70">
+                        <li class="flex items-center gap-2">
+                            <i class="fa-regular fa-clock text-champagne"></i>
+                            <span>Seg a Sáb: 10:00 – 19:00</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fa-solid fa-phone text-pinkvibrant"></i>
+                            <a href="tel:+351919108996" class="hover:text-white">919 108 996</a>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fa-regular fa-envelope text-champagne"></i>
+                            <a href="mailto:pinkacessoriosmoda@gmail.com" class="hover:text-white break-all">pinkacessoriosmoda@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/50">
+                <p>&copy; <span id="current-year"></span> Pink – Acessórios de Moda • Braga, Portugal. Todos os direitos reservados.</p>
+                <p>Feito com carinho para complementar os seus melhores momentos.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== BOTÃO FLUTUANTE DE CONTACTO RÁPIDO ==================== -->
+    <div class="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-3">
+        <!-- Menu expansível do botão flutuante -->
+        <div id="fab-menu" class="hidden flex-col gap-2.5 mb-1 transition-all">
+            <a href="https://wa.me/351919108996?text=Ol%C3%A1%20Pink!%20Gostaria%20de%20pedir%20uma%20informa%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 bg-white text-charcoal px-4 py-2.5 rounded-full shadow-lg border border-gray-100 hover:bg-emerald-50 transition-colors">
+                <span class="text-xs font-bold">WhatsApp</span>
+                <span class="w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center"><i class="fa-brands fa-whatsapp"></i></span>
+            </a>
+            <a href="https://www.instagram.com/pink_acessoriosdemoda?cnvx=NWdwbXZucDVzZGY3" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 bg-white text-charcoal px-4 py-2.5 rounded-full shadow-lg border border-gray-100 hover:bg-pinkblush transition-colors">
+                <span class="text-xs font-bold">Instagram DM</span>
+                <span class="w-8 h-8 rounded-full bg-pinkbrand text-white flex items-center justify-center"><i class="fa-brands fa-instagram"></i></span>
+            </a>
+            <a href="tel:+351919108996" class="flex items-center gap-3 bg-white text-charcoal px-4 py-2.5 rounded-full shadow-lg border border-gray-100 hover:bg-champagnelight transition-colors">
+                <span class="text-xs font-bold">Ligar (919 108 996)</span>
+                <span class="w-8 h-8 rounded-full bg-champagne text-white flex items-center justify-center"><i class="fa-solid fa-phone text-xs"></i></span>
+            </a>
+        </div>
+
+        <!-- Botão Principal -->
+        <button id="fab-toggle" aria-label="Contactar Pink" class="btn-pink w-14 h-14 rounded-full text-white shadow-xl flex items-center justify-center text-2xl focus:outline-none">
+            <i id="fab-icon" class="fa-regular fa-comment-dots"></i>
+        </button>
+    </div>
+
+    <!-- ==================== MODAL DE CONSULTA RÁPIDA ==================== -->
+    <div id="inquiry-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/60 backdrop-blur-sm">
+        <div class="bg-white rounded-[2rem] max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-pinksoft relative animate-[fadeIn_0.2s_ease-out]">
+            <button onclick="closeInquiryModal()" aria-label="Fechar janela" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-pinkblush text-charcoal hover:bg-pinkbrand hover:text-white flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <span class="text-xs font-bold uppercase tracking-wider text-pinkbrand">Atendimento Pink</span>
+            <h3 class="text-2xl font-bold text-charcoal mt-1 mb-2">Pedir Informação ou Encomendar</h3>
+            <p class="text-xs sm:text-sm text-charcoal/70 mb-5">
+                Escreva o que procura e escolha por onde prefere falar connosco (WhatsApp, Instagram ou E-mail).
+            </p>
+
+            <div class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-charcoal/70 mb-1">Assunto</label>
+                    <input type="text" id="modal-topic" value="Consulta de preço / disponibilidade" class="w-full px-4 py-2.5 rounded-xl bg-pinkblush/50 border border-pinksoft text-sm font-medium text-charcoal focus:outline-none focus:border-pinkbrand">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-charcoal/70 mb-1">A sua mensagem</label>
+                    <textarea id="modal-message" rows="3" placeholder="Olá Pink! Gostaria de saber o preço/disponibilidade de..." class="w-full px-4 py-2.5 rounded-xl bg-pinkblush/50 border border-pinksoft text-sm text-charcoal focus:outline-none focus:border-pinkbrand"></textarea>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                    <button onclick="modalSendWhatsApp()" class="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm flex items-center justify-center gap-2 transition-colors">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>Enviar por WhatsApp</span>
+                    </button>
+                    <button onclick="modalCopyInstagram()" class="btn-pink py-3 px-4 rounded-xl text-white font-semibold text-sm flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-instagram text-lg"></i>
+                        <span>Copiar & Abrir Instagram</span>
+                    </button>
+                </div>
+                <button onclick="modalSendEmail()" class="w-full py-2.5 px-4 rounded-xl border border-pinksoft hover:bg-pinkblush text-charcoal font-semibold text-xs flex items-center justify-center gap-2 transition-colors">
+                    <i class="fa-regular fa-envelope text-pinkbrand"></i>
+                    <span>Enviar por E-mail (pinkacessoriosmoda@gmail.com)</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== NOTIFICAÇÃO TOAST (Substitui alert) ==================== -->
+    <div id="toast-notification" class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 hidden bg-charcoal text-white px-5 py-3 rounded-2xl shadow-xl text-sm font-medium flex items-center gap-2.5 max-w-[90vw]">
+        <i class="fa-solid fa-circle-check text-pinkvibrant"></i>
+        <span id="toast-text">Mensagem copiada!</span>
+    </div>
+
+    <!-- ==================== SCRIPTS JAVASCRIPT ==================== -->
+    <script>
+        // 1. Ano atual no Footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // 2. Menu Mobile Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMobileMenu() {
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // 3. Botão Flutuante (FAB) Toggle
+        const fabToggle = document.getElementById('fab-toggle');
+        const fabMenu = document.getElementById('fab-menu');
+        const fabIcon = document.getElementById('fab-icon');
+
+        fabToggle.addEventListener('click', () => {
+            const isHidden = fabMenu.classList.contains('hidden');
+            if (isHidden) {
+                fabMenu.classList.remove('hidden');
+                fabMenu.classList.add('flex');
+                fabIcon.classList.remove('fa-regular', 'fa-comment-dots');
+                fabIcon.classList.add('fa-solid', 'fa-xmark');
+            } else {
+                fabMenu.classList.add('hidden');
+                fabMenu.classList.remove('flex');
+                fabIcon.classList.remove('fa-solid', 'fa-xmark');
+                fabIcon.classList.add('fa-regular', 'fa-comment-dots');
+            }
+        });
+
+        // 4. Filtro Interativo de Coleções
+        function filterCategories(category) {
+            const buttons = document.querySelectorAll('.filter-btn');
+            const cards = document.querySelectorAll('.category-card');
+
+            buttons.forEach(btn => {
+                if (btn.getAttribute('data-filter') === category) {
+                    btn.classList.remove('bg-white', 'text-charcoal/80', 'border', 'border-pinksoft');
+                    btn.classList.add('bg-pinkbrand', 'text-white', 'shadow-sm');
+                } else {
+                    btn.classList.add('bg-white', 'text-charcoal/80', 'border', 'border-pinksoft');
+                    btn.classList.remove('bg-pinkbrand', 'text-white', 'shadow-sm');
+                }
+            });
+
+            cards.forEach(card => {
+                if (category === 'todos' || card.getAttribute('data-category') === category) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        // 5. Estado em tempo real do horário da Loja de Tadim (Seg-Sáb 10:00 - 19:00, Hora de Portugal)
+        function updateStoreStatus() {
+            const badgeText = document.getElementById('store-status-text');
+            const badgeContainer = document.getElementById('store-status-badge');
+            if (!badgeText || !badgeContainer) return;
+
+            try {
+                const now = new Date();
+                const lisbonTime = new Date(now.toLocaleString('en-US', { timeZone: 'Europe/Lisbon' }));
+                const day = lisbonTime.getDay(); // 0 = Domingo, 1-6 = Seg-Sáb
+                const hour = lisbonTime.getHours();
+                const dot = badgeContainer.querySelector('span');
+
+                if (day >= 1 && day <= 6 && hour >= 10 && hour < 19) {
+                    badgeText.textContent = 'Aberto agora (até às 19:00)';
+                    dot.className = 'w-2 h-2 rounded-full bg-emerald-500 animate-pulse';
+                } else if (day >= 1 && day <= 6 && hour < 10) {
+                    badgeText.textContent = 'Abre hoje às 10:00';
+                    dot.className = 'w-2 h-2 rounded-full bg-amber-500';
+                } else {
+                    badgeText.textContent = 'Encerrado agora';
+                    dot.className = 'w-2 h-2 rounded-full bg-rose-500';
+                }
+            } catch (e) {
+                badgeText.textContent = 'Seg–Sáb: 10:00–19:00';
+            }
+        }
+        updateStoreStatus();
+
+        // 6. Sistema de Notificação Toast (Sem alert())
+        function showToast(message) {
+            const toast = document.getElementById('toast-notification');
+            const toastText = document.getElementById('toast-text');
+            toastText.textContent = message;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3800);
+        }
+
+        // Função segura para copiar texto para o clipboard
+        function copyToClipboard(text) {
+            const tempInput = document.createElement('textarea');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+        }
+
+        // 7. Funções do Formulário da Secção Contacto
+        function buildFormMessage() {
+            const name = document.getElementById('client-name').value.trim();
+            const topic = document.getElementById('inquiry-topic').value;
+            const store = document.getElementById('inquiry-store').value;
+            const msg = document.getElementById('inquiry-message').value.trim();
+
+            let text = `Olá Pink – Acessórios de Moda!`;
+            if (name) text += ` O meu nome é ${name}.`;
+            text += `\n• Assunto: ${topic}`;
+            text += `\n• Preferência: ${store}`;
+            if (msg) text += `\n• Mensagem: ${msg}`;
+            else text += `\n• Gostaria de obter mais informações sobre artigos e disponibilidade.`;
+            return text;
+        }
+
+        function sendViaWhatsApp() {
+            const message = encodeURIComponent(buildFormMessage());
+            window.open(`https://wa.me/351919108996?text=${message}`, '_blank', 'noopener,noreferrer');
+        }
+
+        function copyAndOpenInstagram() {
+            const message = buildFormMessage();
+            copyToClipboard(message);
+            showToast('Mensagem copiada! A abrir o Instagram da Pink...');
+            setTimeout(() => {
+                window.open('https://www.instagram.com/pink_acessoriosdemoda?cnvx=NWdwbXZucDVzZGY3', '_blank', 'noopener,noreferrer');
+            }, 900);
+        }
+
+        function sendViaEmail() {
+            const topic = encodeURIComponent(`Contacto Site Pink: ${document.getElementById('inquiry-topic').value}`);
+            const body = encodeURIComponent(buildFormMessage());
+            window.location.href = `mailto:pinkacessoriosmoda@gmail.com?subject=${topic}&body=${body}`;
+        }
+
+        // 8. Funções do Modal Rápido
+        const inquiryModal = document.getElementById('inquiry-modal');
+        const modalTopicInput = document.getElementById('modal-topic');
+        const modalMessageInput = document.getElementById('modal-message');
+
+        function openInquiryModal(topic = 'Consulta de preço / disponibilidade') {
+            modalTopicInput.value = topic;
+            inquiryModal.classList.remove('hidden');
+            inquiryModal.classList.add('flex');
+        }
+
+        function closeInquiryModal() {
+            inquiryModal.classList.add('hidden');
+            inquiryModal.classList.remove('flex');
+        }
+
+        inquiryModal.addEventListener('click', (e) => {
+            if (e.target === inquiryModal) closeInquiryModal();
+        });
+
+        function buildModalMessage() {
+            const topic = modalTopicInput.value.trim() || 'Informação';
+            const msg = modalMessageInput.value.trim() || 'Gostaria de saber preços e disponibilidade de artigos.';
+            return `Olá Pink! (${topic})\n${msg}`;
+        }
+
+        function modalSendWhatsApp() {
+            const text = encodeURIComponent(buildModalMessage());
+            window.open(`https://wa.me/351919108996?text=${text}`, '_blank', 'noopener,noreferrer');
+            closeInquiryModal();
+        }
+
+        function modalCopyInstagram() {
+            copyToClipboard(buildModalMessage());
+            showToast('Mensagem copiada! Cole na mensagem privada do Instagram.');
+            setTimeout(() => {
+                window.open('https://www.instagram.com/pink_acessoriosdemoda?cnvx=NWdwbXZucDVzZGY3', '_blank', 'noopener,noreferrer');
+                closeInquiryModal();
+            }, 900);
+        }
+
+        function modalSendEmail() {
+            const subject = encodeURIComponent(`Pedido de Informação – ${modalTopicInput.value}`);
+            const body = encodeURIComponent(buildModalMessage());
+            window.location.href = `mailto:pinkacessoriosmoda@gmail.com?subject=${subject}&body=${body}`;
+            closeInquiryModal();
+        }
+
+        // 9. Animação suave ao rolar (Scroll Reveal)
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+    </script>
+</body>
+</html>
+```
