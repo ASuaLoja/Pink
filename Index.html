@@ -1,0 +1,314 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-PT" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pink – Acessórios de Moda | Roupa, Cerimónia e Acessórios em Braga</title>
+    <meta name="description" content="Pink – Acessórios de Moda em Braga (Tadim e Celeirós). 18 anos a vestir e a complementar momentos especiais: bijuteria, malas, cerimónia, moda infantil (Mayoral, Abel & Lula) e envios por CTT.">
+    
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Configuração personalizada Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pinkblush: '#fdf2f5',
+                        pinksoft: '#fce7ee',
+                        pinkbrand: '#d6336c',
+                        pinkvibrant: '#e64980',
+                        champagne: '#c59b5f',
+                        champagnelight: '#f4ece1',
+                        charcoal: '#2b2d42',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(214, 51, 108, 0.12)',
+                        'card': '0 4px 25px rgba(43, 45, 66, 0.05)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Estilos customizados e animações suaves */
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: #2b2d42;
+            background-color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .font-serif {
+            font-family: 'Playfair Display', Georgia, serif;
+        }
+
+        /* Animação Reveal on Scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: all 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Gradiente sutil hero */
+        .hero-gradient {
+            background: radial-gradient(circle at 85% 20%, #fce7ee 0%, #fdf2f5 45%, #ffffff 100%);
+        }
+
+        /* Efeito de brilho dourado/rosa */
+        .btn-pink {
+            background: linear-gradient(135deg, #d6336c 0%, #e64980 100%);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .btn-pink:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 24px -6px rgba(214, 51, 108, 0.4);
+        }
+
+        /* Esconder scrollbar nos filtros horizontais mobile */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-pinksoft selection:text-pinkbrand">
+
+    <!-- ==================== HEADER / NAVEGAÇÃO FIXA ==================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/90 backdrop-blur-md border-b border-pinksoft">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                
+                <!-- Logótipo Pink inspirado na estrela da marca -->
+                <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="relative w-11 h-11 rounded-2xl bg-gradient-to-br from-pinkblush to-pinksoft border border-pinkbrand/20 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+                        <!-- SVG Estrela & Estética Pink -->
+                        <svg class="w-7 h-7 text-pinkbrand" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M32 6L38.8 23.2L57.4 24.4L43.1 36.3L47.7 54.4L32 44.5L16.3 54.4L20.9 36.3L6.6 24.4L25.2 23.2L32 6Z" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" fill="#fce7ee"/>
+                            <circle cx="32" cy="32" r="4" fill="#c59b5f"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-serif text-2xl font-bold tracking-tight text-pinkbrand leading-none">Pink</span>
+                        <span class="text-[11px] uppercase tracking-[0.2em] text-champagne font-semibold mt-1">Acessórios de Moda</span>
+                    </div>
+                </a>
+
+                <!-- Menu Desktop -->
+                <nav class="hidden lg:flex items-center space-x-7 text-sm font-medium text-charcoal/85">
+                    <a href="#inicio" class="hover:text-pinkbrand transition-colors">Início</a>
+                    <a href="#sobre" class="hover:text-pinkbrand transition-colors">Sobre Nós</a>
+                    <a href="#colecoes" class="hover:text-pinkbrand transition-colors">Coleções & Marcas</a>
+                    <a href="#servicos" class="hover:text-pinkbrand transition-colors">Serviços & Envios</a>
+                    <a href="#lojas" class="hover:text-pinkbrand transition-colors">Lojas & Horários</a>
+                    <a href="#avaliacoes" class="hover:text-pinkbrand transition-colors">Avaliações</a>
+                    <a href="#contacto" class="hover:text-pinkbrand transition-colors">Contacto</a>
+                </nav>
+
+                <!-- Ações Desktop -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="https://www.instagram.com/pink_acessoriosdemoda?cnvx=NWdwbXZucDVzZGY3" target="_blank" rel="noopener noreferrer" aria-label="Instagram Pink" class="w-10 h-10 rounded-full bg-pinkblush text-pinkbrand hover:bg-pinkbrand hover:text-white flex items-center justify-center transition-colors">
+                        <i class="fa-brands fa-instagram text-lg"></i>
+                    </a>
+                    <button onclick="openInquiryModal()" class="btn-pink text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-sm flex items-center gap-2">
+                        <i class="fa-regular fa-paper-plane"></i>
+                        <span>Pedir Info / Encomendar</span>
+                    </button>
+                </div>
+
+                <!-- Botão Menu Mobile -->
+                <button id="mobile-menu-btn" aria-label="Abrir Menu" class="lg:hidden p-2.5 rounded-xl text-charcoal hover:bg-pinkblush transition-colors">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-pinksoft px-4 pt-3 pb-6 shadow-xl">
+            <div class="flex flex-col space-y-3 text-base font-medium">
+                <a href="#inicio" class="mobile-link py-2 px-3 rounded-xl hover:bg-pinkblush text-charcoal">Início</a>
+                <a href="#sobre" class="mobile-link py-2 px-3 rounded-xl hover:bg-pinkblush text-charcoal">Sobre Nós</a>
+                <a href="#colecoes" class="mobile-link py-2 px-3 rounded-xl hover:bg-pinkblush text-charcoal">Coleções & Marcas</a>
+                <a href="#servicos" class="mobile-link py-2 px-3 rounded-xl hover:bg-pinkblush text-charcoal">Serviços & Envios</a>
+                <a href="#lojas" class="mobile-link py-2 px-3 rounded-xl hover:bg-pinkblush text-charcoal">Lojas & Horários</a>
+                <a href="#avaliacoes" class="mobile-link py-2 px-3 rounded-xl hover:bg-pinkblush text-charcoal">Avaliações</a>
+                <a href="#contacto" class="mobile-link py-2 px-3 rounded-xl hover:bg-pinkblush text-charcoal">Contacto</a>
+            </div>
+            <div class="mt-5 pt-4 border-t border-pinksoft flex flex-col gap-3">
+                <button onclick="openInquiryModal(); toggleMobileMenu();" class="btn-pink w-full text-white font-semibold py-3 rounded-full flex items-center justify-center gap-2">
+                    <i class="fa-regular fa-comment-dots"></i>
+                    <span>Consultar Disponibilidade</span>
+                </button>
+                <div class="flex justify-center gap-4 pt-1">
+                    <a href="https://www.instagram.com/pink_acessoriosdemoda?cnvx=NWdwbXZucDVzZGY3" target="_blank" rel="noopener noreferrer" class="text-pinkbrand font-medium text-sm flex items-center gap-1.5">
+                        <i class="fa-brands fa-instagram"></i> Instagram
+                    </a>
+                    <span class="text-gray-300">|</span>
+                    <a href="https://www.facebook.com/share/1Kwdnopu93/" target="_blank" rel="noopener noreferrer" class="text-pinkbrand font-medium text-sm flex items-center gap-1.5">
+                        <i class="fa-brands fa-facebook"></i> Facebook
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="inicio" class="hero-gradient pt-32 pb-20 lg:pt-40 lg:pb-28 relative overflow-hidden">
+        <!-- Elementos decorativos suaves -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-pinkbrand/5 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-10 -left-20 w-72 h-72 bg-champagne/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Texto Principal -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-pinkbrand/20 shadow-sm mb-6">
+                        <span class="w-2 h-2 rounded-full bg-pinkbrand animate-pulse"></span>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-pinkbrand">Braga • Tadim & Celeirós</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-charcoal leading-[1.15] mb-6">
+                        18 anos a vestir e a complementar <span class="text-pinkbrand italic font-medium">momentos especiais</span> em Braga.
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-charcoal/75 max-w-2xl mx-auto lg:mx-0 leading-relaxed mb-8">
+                        Da bijuteria e malas às coleções de cerimónia, moda infantil e praia. Um atendimento próximo, descontraído e personalizado para encontrar o look perfeito — nas nossas lojas ou à distância de uma mensagem com envio por CTT.
+                    </p>
+
+                    <!-- Botões CTA -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="https://www.instagram.com/pink_acessoriosdemoda?cnvx=NWdwbXZucDVzZGY3" target="_blank" rel="noopener noreferrer" class="btn-pink w-full sm:w-auto text-white font-semibold px-7 py-3.5 rounded-full flex items-center justify-center gap-2.5 shadow-md">
+                            <i class="fa-brands fa-instagram text-lg"></i>
+                            <span>Ver Novidades no Instagram</span>
+                        </a>
+                        
+                        <button onclick="openInquiryModal()" class="w-full sm:w-auto bg-white hover:bg-pinkblush text-pinkbrand border border-pinkbrand/30 font-semibold px-7 py-3.5 rounded-full flex items-center justify-center gap-2 transition-all shadow-sm">
+                            <i class="fa-regular fa-envelope"></i>
+                            <span>Pedir Informações / Encomendar</span>
+                        </button>
+                    </div>
+
+                    <div class="mt-6 flex items-center justify-center lg:justify-start gap-6 text-sm text-charcoal/70">
+                        <a href="#lojas" class="inline-flex items-center gap-1.5 font-medium text-champagne hover:text-pinkbrand transition-colors underline decoration-champagne/40 underline-offset-4">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Conhecer As Nossas Lojas</span>
+                        </a>
+                        <span class="hidden sm:inline text-gray-300">•</span>
+                        <span class="hidden sm:inline-flex items-center gap-1.5">
+                            <i class="fa-solid fa-truck-fast text-pinkbrand"></i> Envios CTT para todo o país
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Card Visual / Editorial Boutique -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-md">
+                        <!-- Moldura elegante -->
+                        <div class="bg-white p-4 sm:p-5 rounded-[2rem] shadow-soft border border-pinksoft relative z-10">
+                            <div class="relative rounded-[1.5rem] overflow-hidden aspect-[4/5] bg-pinkblush flex flex-col justify-between p-7 text-white" style="background: linear-gradient(155deg, #d6336c 0%, #e64980 55%, #c59b5f 100%);">
+                                <!-- Padrão decorativo SVG sutil -->
+                                <svg class="absolute inset-0 w-full h-full opacity-15 pointer-events-none" viewBox="0 0 400 500" fill="none">
+                                    <circle cx="320" cy="80" r="140" stroke="white" stroke-width="1.5"/>
+                                    <circle cx="320" cy="80" r="100" stroke="white" stroke-width="1"/>
+                                    <circle cx="60" cy="420" r="160" stroke="white" stroke-width="1.5"/>
+                                </svg>
+
+                                <div class="relative z-10 flex justify-between items-start">
+                                    <span class="px-3.5 py-1 rounded-full bg-white/20 backdrop-blur-md text-xs font-semibold tracking-wider uppercase">
+                                        Coleções Sazonais
+                                    </span>
+                                    <div class="w-10 h-10 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center">
+                                        <i class="fa-solid fa-sparkles text-white"></i>
+                                    </div>
+                                </div>
+
+                                <div class="relative z-10 my-auto py-6">
+                                    <p class="font-serif italic text-2xl sm:text-3xl leading-snug mb-3">
+                                        "O detalhe certo transforma qualquer visual numa memória inesquecível."
+                                    </p>
+                                    <div class="w-12 h-0.5 bg-white/60 rounded-full"></div>
+                                </div>
+
+                                <div class="relative z-10 bg-white/95 text-charcoal rounded-2xl p-4 shadow-lg backdrop-blur-md">
+                                    <div class="flex items-center justify-between">
+                                        <div>
+                                            <p class="text-xs font-bold uppercase tracking-wider text-pinkbrand">Novidades Todos os Dias</p>
+                                            <p class="text-sm font-medium text-charcoal/80 mt-0.5">Sugestões de looks nas redes sociais</p>
+                                        </div>
+                                        <a href="https://www.instagram.com/pink_acessoriosdemoda?cnvx=NWdwbXZucDVzZGY3" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-xl bg-pinkblush text-pinkbrand flex items-center justify-center hover:bg-pinkbrand hover:text-white transition-colors">
+                                            <i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Selo Flutuante 18 Anos -->
+                        <div class="absolute -bottom-5 -left-4 sm:-left-6 z-20 bg-white rounded-2xl p-4 shadow-xl border border-champagne/30 flex items-center gap-3.5">
+                            <div class="w-12 h-12 rounded-xl bg-champagnelight text-champagne flex items-center justify-center font-serif font-bold text-xl">
+                                18+
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-wider text-champagne">Anos em Braga</p>
+                                <p class="text-sm font-semibold text-charcoal">Confiança & Proximidade</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECÇÃO SOBRE A PINK & ESTATÍSTICAS ==================== -->
+    <section id="sobre" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center reveal">
+                <div class="lg:col-span-6">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-champagne">A Nossa História</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-charcoal mt-2 mb-6 leading-tight">
+                        Mais do que uma loja, um espaço de <span class="text-pinkbrand">inspiração e proximidade</span>.
+                    </h2>
+                    <div class="space-y-4 text-charcoal/80 leading-relaxed">
+                        <p>
+                            Com cerca de <strong>18 anos de história em Braga</strong>, a <strong>Pink – Acessórios de Moda</strong> nasceu da paixão por ajudar cada cliente a sentir-se confiante e especial em todas as fases da vida.
+                        </p>
+                        <p>
+                            Somos reconhecidos pelo nosso <strong>atendimento próximo nas redes sociais</strong>, com um estilo descontraído, autêntico e sempre focado em sugestões de looks completos e novidades sazonais. Seja para o dia a dia, para o guarda-roupa dos mais pequenos ou para uma cerimónia inesquecível, reunimos opções pensadas para diferentes idades e ocasiões.
+                        </p>
+                    </div>
+
+                    <div class="mt-8 flex flex-wrap gap-3">
+                        <span class="px-4 py-2 rounded-full bg-pinkblush text-pinkbrand text-xs font-semibold">✨ Sugestões de Looks</span>
+                        <span class="px-4 py-2 rounded-full bg-pinkblush text-pinkbrand text-xs font-semibold">👗 Todas as Idades</span>
+                        <span class="px-4 py-2 rounded-full bg-champagnelight text-champagne text-xs font-semibold">💌 Atendimento via DM</span>
+                    </div>
+                </div>
+
+                <!-- Destaques Estatísticos -->
+                <div class="lg:col-span-6 grid sm:grid-cols-2 gap-5">
+                    <div class="p-7 rounded-3xl bg-pinkblush/70 border border-pinksoft hover:shadow-soft tra
